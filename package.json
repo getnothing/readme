@@ -1,0 +1,13 @@
+{
+  "name": "@getnothing/readme",
+  "version": "0.0.0",
+  "private": true,
+  "description": "One README structure for every getnothing project: template, guide and checker",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=26" },
+  "scripts": {
+    "test": "node --test 'scripts/*.test.ts'",
+    "check": "node scripts/check-readme.ts README.md && node scripts/check-readme.ts --no-links TEMPLATE.md"
+  }
+}
