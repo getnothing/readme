@@ -42,7 +42,7 @@ workflow badges pointing at missing files.
 ## Captures
 
 Light and dark pairs where the product has both, 1600×1000 for the hero, WebP, under 300 KB each, stored in
-`.github/assets/`. Use the project's docs site (`getnothing.github.io/<repo>/`) or Storybook for UI projects.
+`.github/assets/`. Use the project's docs site (`<repo>.getnothing.dev`) or Storybook for UI projects.
 
 ## Anchors
 
